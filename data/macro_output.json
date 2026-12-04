@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-04T08:53:39.231014",
+    "timestamp": "2026-12-04T21:23:32.403932",
     "tese_score": 69.3,
     "tese_status": "verde",
     "fatores": {
@@ -60,9 +60,9 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 5.2014,
-            "data_atual": "2026-12-03",
-            "valor_atual": 5.6065,
-            "delta": 0.4051,
+            "data_atual": "2026-12-04",
+            "valor_atual": 5.6934,
+            "delta": 0.492,
             "sub_score": 0.0
         },
         "di_jan27": {
