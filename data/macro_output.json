@@ -1,31 +1,31 @@
 {
-    "timestamp": "2026-12-15T10:35:58.561721",
-    "tese_score": 64.9,
-    "tese_status": "amarelo",
+    "timestamp": "2026-12-16T06:21:08.428330",
+    "tese_score": 72.6,
+    "tese_status": "verde",
     "fatores": {
         "desinflacao": {
             "label": "Desinflação",
             "peso": 0.3,
-            "score": 8.463999999999999,
+            "score": 8.459999999999994,
             "status": "verde"
         },
         "juros": {
             "label": "Ciclo de Juros",
             "peso": 0.25,
-            "score": 8.463999999999999,
+            "score": 8.459999999999994,
             "status": "verde"
         },
         "cambio_fiscal": {
             "label": "Câmbio / Fiscal",
             "peso": 0.2,
-            "score": 4.340249999999998,
+            "score": 4.431749999999996,
             "status": "amarelo"
         },
         "externo": {
             "label": "Externo",
             "peso": 0.15,
-            "score": 5.0,
-            "status": "amarelo"
+            "score": 10.0,
+            "status": "verde"
         },
         "mercado": {
             "label": "Mercado (Ibovespa)",
@@ -50,7 +50,7 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.14,
-            "data_atual": "2026-12-12",
+            "data_atual": "2026-12-16",
             "valor_atual": 0.1375,
             "delta": -0.0025000000000000022,
             "sub_score": 5.0
@@ -60,9 +60,9 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 5.2014,
-            "data_atual": "2026-12-11",
-            "valor_atual": 5.7407,
-            "delta": 0.5393000000000008,
+            "data_atual": "2026-12-15",
+            "valor_atual": 5.7868,
+            "delta": 0.5854000000000008,
             "sub_score": 0.0
         },
         "di_jan27": {
@@ -70,19 +70,19 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.1377,
-            "data_atual": "2026-12-11",
-            "valor_atual": 0.13654,
-            "delta": -0.0011599999999999944,
-            "sub_score": 6.159999999999995
+            "data_atual": "2026-12-14",
+            "valor_atual": 0.13655,
+            "delta": -0.0011499999999999844,
+            "sub_score": 6.149999999999984
         },
         "di_jan31": {
             "label": "DI Jan/31",
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.14622,
-            "data_atual": "2026-12-11",
-            "valor_atual": 0.14088,
-            "delta": -0.005339999999999984,
+            "data_atual": "2026-12-14",
+            "valor_atual": 0.1394,
+            "delta": -0.006819999999999993,
             "sub_score": 10.0
         },
         "ntnb_2031": {
@@ -90,9 +90,9 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.08144,
-            "data_atual": "2026-12-11",
-            "valor_atual": 0.0747,
-            "delta": -0.006739999999999996,
+            "data_atual": "2026-12-14",
+            "valor_atual": 0.074227,
+            "delta": -0.007212999999999997,
             "sub_score": 10.0
         },
         "ntnb_2050": {
@@ -100,19 +100,19 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.075387,
-            "data_atual": "2026-12-11",
-            "valor_atual": 0.0726,
-            "delta": -0.002786999999999998,
-            "sub_score": 9.644999999999996
+            "data_atual": "2026-12-14",
+            "valor_atual": 0.072478,
+            "delta": -0.002908999999999995,
+            "sub_score": 9.848333333333324
         },
         "brent": {
             "label": "Brent",
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 90.87000274658203,
-            "data_atual": "2026-12-14",
-            "valor_atual": 84.77999877929688,
-            "delta": -6.090003967285156,
+            "data_atual": "2026-12-15",
+            "valor_atual": 83.16999816894531,
+            "delta": -7.700004577636719,
             "sub_score": 10.0
         },
         "treasury_10y": {
@@ -120,10 +120,10 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.4723999977111817,
-            "data_atual": "2026-12-14",
-            "valor_atual": 0.48590002059936527,
-            "delta": 0.013500022888183583,
-            "sub_score": 0.0
+            "data_atual": "2026-12-15",
+            "valor_atual": null,
+            "delta": null,
+            "sub_score": 10.0
         },
         "ibovespa": {
             "label": "Ibovespa",
