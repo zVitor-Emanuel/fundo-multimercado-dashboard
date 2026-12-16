@@ -1,36 +1,36 @@
 {
-    "timestamp": "2026-12-16T06:21:08.428330",
-    "tese_score": 72.6,
-    "tese_status": "verde",
+    "timestamp": "2026-12-16T21:33:03.335178",
+    "tese_score": 63.9,
+    "tese_status": "amarelo",
     "fatores": {
         "desinflacao": {
             "label": "Desinflação",
             "peso": 0.3,
-            "score": 8.459999999999994,
+            "score": 8.467999999999991,
             "status": "verde"
         },
         "juros": {
             "label": "Ciclo de Juros",
             "peso": 0.25,
-            "score": 8.459999999999994,
+            "score": 8.467999999999991,
             "status": "verde"
         },
         "cambio_fiscal": {
             "label": "Câmbio / Fiscal",
             "peso": 0.2,
-            "score": 4.431749999999996,
+            "score": 4.4677500000000006,
             "status": "amarelo"
         },
         "externo": {
             "label": "Externo",
             "peso": 0.15,
-            "score": 10.0,
-            "status": "verde"
+            "score": 5.0,
+            "status": "amarelo"
         },
         "mercado": {
             "label": "Mercado (Ibovespa)",
             "peso": 0.1,
-            "score": 2.2075,
+            "score": 0.8525,
             "status": "vermelho"
         }
     },
@@ -70,19 +70,19 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.1377,
-            "data_atual": "2026-12-14",
-            "valor_atual": 0.13655,
-            "delta": -0.0011499999999999844,
-            "sub_score": 6.149999999999984
+            "data_atual": "2026-12-15",
+            "valor_atual": 0.13653,
+            "delta": -0.0011699999999999766,
+            "sub_score": 6.169999999999977
         },
         "di_jan31": {
             "label": "DI Jan/31",
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.14622,
-            "data_atual": "2026-12-14",
-            "valor_atual": 0.1394,
-            "delta": -0.006819999999999993,
+            "data_atual": "2026-12-15",
+            "valor_atual": 0.13875,
+            "delta": -0.007469999999999977,
             "sub_score": 10.0
         },
         "ntnb_2031": {
@@ -90,9 +90,9 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.08144,
-            "data_atual": "2026-12-14",
-            "valor_atual": 0.074227,
-            "delta": -0.007212999999999997,
+            "data_atual": "2026-12-15",
+            "valor_atual": 0.073611,
+            "delta": -0.007829000000000003,
             "sub_score": 10.0
         },
         "ntnb_2050": {
@@ -100,10 +100,10 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.075387,
-            "data_atual": "2026-12-14",
-            "valor_atual": 0.072478,
-            "delta": -0.002908999999999995,
-            "sub_score": 9.848333333333324
+            "data_atual": "2026-12-15",
+            "valor_atual": 0.07243,
+            "delta": -0.0029570000000000013,
+            "sub_score": 9.928333333333335
         },
         "brent": {
             "label": "Brent",
@@ -121,19 +121,19 @@
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.4723999977111817,
             "data_atual": "2026-12-15",
-            "valor_atual": null,
-            "delta": null,
-            "sub_score": 10.0
+            "valor_atual": 0.4839000225067139,
+            "delta": 0.011500024795532193,
+            "sub_score": 0.0
         },
         "ibovespa": {
             "label": "Ibovespa",
             "direcao_favoravel": "alta",
             "data_inicial": "2026-08-17",
             "valor_inicial": 166784.0,
-            "data_atual": "2026-12-14",
-            "valor_atual": 163550.0,
-            "delta": -3234.0,
-            "sub_score": 2.2075
+            "data_atual": "2026-12-15",
+            "valor_atual": 162466.0,
+            "delta": -4318.0,
+            "sub_score": 0.8525
         }
     }
 }
