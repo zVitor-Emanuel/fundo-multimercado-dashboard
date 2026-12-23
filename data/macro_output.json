@@ -1,6 +1,6 @@
 {
-    "timestamp": "2026-12-22T19:49:29.104754",
-    "tese_score": 67.7,
+    "timestamp": "2026-12-23T00:11:41.673287",
+    "tese_score": 65.5,
     "tese_status": "verde",
     "fatores": {
         "desinflacao": {
@@ -24,14 +24,14 @@
         "externo": {
             "label": "Externo",
             "peso": 0.15,
-            "score": 3.4200007120768228,
+            "score": 3.1800003051757812,
             "status": "vermelho"
         },
         "mercado": {
             "label": "Mercado (Ibovespa)",
             "peso": 0.1,
-            "score": 7.005,
-            "status": "verde"
+            "score": 5.20109375,
+            "status": "amarelo"
         }
     },
     "indicadores": {
@@ -50,7 +50,7 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.14,
-            "data_atual": "2026-12-22",
+            "data_atual": "2026-12-23",
             "valor_atual": 0.1375,
             "delta": -0.0025000000000000022,
             "sub_score": 5.0
@@ -110,19 +110,19 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 90.87000274658203,
-            "data_atual": "2026-12-21",
-            "valor_atual": 90.61000061035156,
-            "delta": -0.26000213623046875,
-            "sub_score": 6.8400014241536455
+            "data_atual": "2026-12-22",
+            "valor_atual": 91.33000183105469,
+            "delta": 0.45999908447265625,
+            "sub_score": 6.3600006103515625
         },
         "treasury_10y": {
             "label": "US Treasury 10Y",
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.4723999977111817,
-            "data_atual": "2026-12-21",
-            "valor_atual": 0.5010000228881836,
-            "delta": 0.028600025177001887,
+            "data_atual": "2026-12-22",
+            "valor_atual": 0.5011000156402589,
+            "delta": 0.02870001792907717,
             "sub_score": 0.0
         },
         "ibovespa": {
@@ -130,10 +130,10 @@
             "direcao_favoravel": "alta",
             "data_inicial": "2026-08-17",
             "valor_inicial": 166784.0,
-            "data_atual": "2026-12-21",
-            "valor_atual": 167388.0,
-            "delta": 604.0,
-            "sub_score": 7.005
+            "data_atual": "2026-12-22",
+            "valor_atual": 165944.875,
+            "delta": -839.125,
+            "sub_score": 5.20109375
         }
     }
 }
