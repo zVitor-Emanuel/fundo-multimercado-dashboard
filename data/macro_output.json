@@ -1,6 +1,6 @@
 {
-    "timestamp": "2026-12-24T23:56:19.929738",
-    "tese_score": 67.2,
+    "timestamp": "2026-12-25T19:12:43.702299",
+    "tese_score": 67.1,
     "tese_status": "verde",
     "fatores": {
         "desinflacao": {
@@ -24,7 +24,7 @@
         "externo": {
             "label": "Externo",
             "peso": 0.15,
-            "score": 3.4066670735677085,
+            "score": 3.3566665649414062,
             "status": "vermelho"
         },
         "mercado": {
@@ -50,7 +50,7 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.14,
-            "data_atual": "2026-12-24",
+            "data_atual": "2026-12-25",
             "valor_atual": 0.1375,
             "delta": -0.0025000000000000022,
             "sub_score": 5.0
@@ -110,17 +110,17 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 90.87000274658203,
-            "data_atual": "2026-12-23",
-            "valor_atual": 90.6500015258789,
-            "delta": -0.220001220703125,
-            "sub_score": 6.813334147135417
+            "data_atual": "2026-12-24",
+            "valor_atual": 90.80000305175781,
+            "delta": -0.06999969482421875,
+            "sub_score": 6.7133331298828125
         },
         "treasury_10y": {
             "label": "US Treasury 10Y",
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.4723999977111817,
-            "data_atual": "2026-12-23",
+            "data_atual": "2026-12-24",
             "valor_atual": 0.5027999877929688,
             "delta": 0.030399990081787065,
             "sub_score": 0.0
