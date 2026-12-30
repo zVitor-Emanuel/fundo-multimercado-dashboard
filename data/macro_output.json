@@ -1,6 +1,6 @@
 {
-    "timestamp": "2026-12-29T20:38:36.366928",
-    "tese_score": 67.0,
+    "timestamp": "2026-12-30T01:46:38.037843",
+    "tese_score": 70.3,
     "tese_status": "verde",
     "fatores": {
         "desinflacao": {
@@ -24,13 +24,13 @@
         "externo": {
             "label": "Externo",
             "peso": 0.15,
-            "score": 3.573333740234375,
+            "score": 4.736666361490886,
             "status": "amarelo"
         },
         "mercado": {
             "label": "Mercado (Ibovespa)",
             "peso": 0.1,
-            "score": 6.51625,
+            "score": 8.051171875,
             "status": "verde"
         }
     },
@@ -50,7 +50,7 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.14,
-            "data_atual": "2026-12-29",
+            "data_atual": "2026-12-30",
             "valor_atual": 0.1375,
             "delta": -0.0025000000000000022,
             "sub_score": 5.0
@@ -110,19 +110,19 @@
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 90.87000274658203,
-            "data_atual": "2026-12-28",
-            "valor_atual": 90.1500015258789,
-            "delta": -0.720001220703125,
-            "sub_score": 7.14666748046875
+            "data_atual": "2026-12-29",
+            "valor_atual": 86.66000366210938,
+            "delta": -4.209999084472656,
+            "sub_score": 9.473332722981771
         },
         "treasury_10y": {
             "label": "US Treasury 10Y",
             "direcao_favoravel": "queda",
             "data_inicial": "2026-08-17",
             "valor_inicial": 0.4723999977111817,
-            "data_atual": "2026-12-28",
-            "valor_atual": 0.5035999774932861,
-            "delta": 0.031199979782104426,
+            "data_atual": "2026-12-29",
+            "valor_atual": 0.5064000129699707,
+            "delta": 0.03400001525878904,
             "sub_score": 0.0
         },
         "ibovespa": {
@@ -130,10 +130,10 @@
             "direcao_favoravel": "alta",
             "data_inicial": "2026-08-17",
             "valor_inicial": 166784.0,
-            "data_atual": "2026-12-28",
-            "valor_atual": 166997.0,
-            "delta": 213.0,
-            "sub_score": 6.51625
+            "data_atual": "2026-12-29",
+            "valor_atual": 168224.9375,
+            "delta": 1440.9375,
+            "sub_score": 8.051171875
         }
     }
 }
