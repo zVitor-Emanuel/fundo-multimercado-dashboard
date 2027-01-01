@@ -1,6 +1,6 @@
 {
-    "timestamp": "2027-01-01T01:47:51.807248",
-    "tese_score": 68.3,
+    "timestamp": "2027-01-01T20:41:10.782865",
+    "tese_score": 68.2,
     "tese_status": "verde",
     "fatores": {
         "desinflacao": {
@@ -24,7 +24,7 @@
         "externo": {
             "label": "Externo",
             "peso": 0.15,
-            "score": 3.5366668701171875,
+            "score": 3.5133336385091147,
             "status": "amarelo"
         },
         "mercado": {
@@ -111,9 +111,9 @@
             "data_inicial": "2026-08-17",
             "valor_inicial": 90.87000274658203,
             "data_atual": "2026-12-31",
-            "valor_atual": 90.26000213623047,
-            "delta": -0.6100006103515625,
-            "sub_score": 7.073333740234375
+            "valor_atual": 90.33000183105469,
+            "delta": -0.5400009155273438,
+            "sub_score": 7.0266672770182295
         },
         "treasury_10y": {
             "label": "US Treasury 10Y",
